@@ -3,50 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <title>Minha Cafeteria</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <h1>☕ Bem-vindo à Cafeteria do João</h1>
-    
-    <p>Olá! Aqui você encontra os melhores cafés da cidade.</p>
+    <header>
+        <div class="header-content">
+            <h1>☕ Cafeteria do João</h1>
+            <p class="tagline">Os Melhores Cafés da Cidade</p>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div class="image-box">
-        <img src="img1/image.png" alt="Foto da cafeteria" />
-    </div>
+    <main>
+        <section id="inicio">
+            <p>Olá! Bem-vindo à Cafeteria do João, seu lugar para desfrutar de um café de qualidade em um ambiente aconchegante e acolhedor.</p>
 
-    <h2>Nossos Produtos</h2>
-    
-    <h3>Cafés</h3>
-    <ul>
-        <li>Café preto - R$ 5,00</li>
-        <li>Café com leite - R$ 6,00</li>
-        <li>Cappuccino - R$ 7,00</li>
-        <li>Espresso - R$ 5,50</li>
-    </ul>
+            <div class="image-box">
+                <img src="img1/image.png" alt="Foto da cafeteria" />
+            </div>
+        </section>
 
-    <h3>Salgados</h3>
-    <ul>
-        <li>Croissant - R$ 4,00</li>
-        <li>Pão de Queijo - R$ 3,50</li>
-        <li>Bolo de Chocolate - R$ 5,00</li>
-    </ul>
+        <section id="produtos">
+            <h2>Nossos Produtos</h2>
+            
+            <table class="products-table">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Categoria</th>
+                        <th>Preço</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Café Preto</td>
+                        <td>Bebida</td>
+                        <td>R$ 5,00</td>
+                    </tr>
+                    <tr>
+                        <td>Café com Leite</td>
+                        <td>Bebida</td>
+                        <td>R$ 6,00</td>
+                    </tr>
+                    <tr>
+                        <td>Cappuccino</td>
+                        <td>Bebida</td>
+                        <td>R$ 7,00</td>
+                    </tr>
+                    <tr>
+                        <td>Espresso</td>
+                        <td>Bebida</td>
+                        <td>R$ 5,50</td>
+                    </tr>
+                    <tr>
+                        <td>Croissant</td>
+                        <td>Salgado</td>
+                        <td>R$ 4,00</td>
+                    </tr>
+                    <tr>
+                        <td>Pão de Queijo</td>
+                        <td>Salgado</td>
+                        <td>R$ 3,50</td>
+                    </tr>
+                    <tr>
+                        <td>Bolo de Chocolate</td>
+                        <td>Doce</td>
+                        <td>R$ 5,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-    <h2>Sobre Nós</h2>
-    <p>A Cafeteria do João existe desde 2020. Somos um lugar aconchegante onde você pode tomar um café gostoso e relaxar.</p>
+        <section id="sobre">
+            <h2>Sobre Nós</h2>
+            <p>A Cafeteria do João existe desde 2020. Somos um lugar aconchegante onde você pode tomar um café gostoso e relaxar. Oferecemos um ambiente perfeito para trabalhar, estudar ou simplesmente aproveitar um bom café com amigos.</p>
+        </section>
 
-    <h2>Contato</h2>
-    <p>Telefone: (11) 9999-9999</p>
-    <p>Endereço: Rua Principal, 123</p>
-    <p>Email: contato@cafeteria.com</p>
+        <section id="contato">
+            <h2>Horário de Funcionamento</h2>
+            <table>
+                <tr>
+                    <th>Dia</th>
+                    <th>Horário</th>
+                </tr>
+                <tr>
+                    <td>Segunda a Sexta</td>
+                    <td>7:00 - 18:00</td>
+                </tr>
+                <tr>
+                    <td>Sábado</td>
+                    <td>8:00 - 17:00</td>
+                </tr>
+                <tr>
+                    <td>Domingo</td>
+                    <td>9:00 - 16:00</td>
+                </tr>
+            </table>
 
-    <section>
-        <h2>Promoção da Semana</h2>
-        <p>Peça um café com leite e ganhe 10% de desconto no seu croissant.</p>
-    </section>
+            <h2>Contato</h2>
+            <p><strong>Telefone:</strong> (11) 9999-9999</p>
+            <p><strong>Endereço:</strong> Rua Principal, 123 - São Paulo, SP</p>
+            <p><strong>Email:</strong> contato@cafeteria.com</p>
+            <p><strong>Redes Sociais:</strong> Siga-nos no <a href="https://www.instagram.com" target="_blank">Instagram</a> e no <a href="https://www.facebook.com" target="_blank">Facebook</a></p>
+
+            <h2>Promoção da Semana</h2>
+            <p>Peça um café com leite e ganhe 10% de desconto no seu croissant!</p>
+        </section>
+    </main>
 
     <footer>
-        <p>© 2024 Cafeteria do João. Feito por mim.</p>
+        <div class="footer-content">
+            <p><strong>© 2024 Cafeteria do João</strong></p>
+            <p>Desenvolvido por: Jefferson Helio</p>
+            <p>Matrícula: 2026 | Turma: Desenvolvimento Web</p>
+            <p>Centro de Educação Profissional e Tecnológica do Imbituba - SENAI</p>
+            <p>Contato: contato@cafeteria.com</p>
+        </div>
     </footer>
 
 </body>
